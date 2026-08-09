@@ -11,6 +11,7 @@ local fmt = require( "luasnip.extras.fmt" ).fmt
 local snippets = {
   s( "bash", fmt( [[
   #!/usr/bin/env bash
+  set -euo pipefail
 
   main() {{
     {start}
