@@ -85,7 +85,7 @@ M.schemes = {
       palette = {},
       overrides = {
         Visual = { bg = adjust( "#3d3a7a" ) },
-        Normal = { bg = adjust( "#1a1a1c" ) },
+        Normal = { bg = adjust( "#000003" ) },
         TelescopeNormal = { bg = adjust( "#141416" ) },
         TelescopeBorder = { bg = adjust( "#141416" ), fg = adjust( "#4c4a69" ) },
         TelescopePromptNormal = { bg = adjust( "#141416" ) },
